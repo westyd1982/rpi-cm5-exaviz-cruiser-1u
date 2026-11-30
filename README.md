@@ -1,5 +1,3 @@
-<img width="4032" height="3024" alt="IMG_1310" src="https://github.com/user-attachments/assets/4018979e-a25b-4d48-9ed6-03cab9f2a5a9" />
-<img width="4032" height="3024" alt="IMG_1311" src="https://github.com/user-attachments/assets/1393d387-0a37-4c5b-8e65-58601ba41c05" />
 # rpi-cm5-exaviz-cruiser-1u
 Putting an Exaviz Cruiser board with a Raspberry Pi CM5 in a 1U case creates a powerful but low power 24/7 server.
 
@@ -9,9 +7,13 @@ I’ve built a number of 1U servers using the earlier CM4 IO Board, a small 1U c
 
 My most recent build uses the Exaviz Cuiser Keel in a 1U case with a 4TB 3.5” hard drive to serve as a Jellyfin media server and an Omada Controller (run in Docker) to manage two tp-link Omada WiFi access points and a tp-link managed POE switch. I bought the Cruiser Keel before my application came along. The full Cruiser with the POE switch would have been a better option for my application in that I could have reduced the hardware in my server rack as I wouldn’t have needed a separate POE switch for the access points and other network equipment.
 
+<img width="4032" height="3024" alt="IMG_1310" src="https://github.com/user-attachments/assets/4018979e-a25b-4d48-9ed6-03cab9f2a5a9" />
+
 <b>The Build</b>
 
 The Rackchoice 1U Compact mini-ITX Chassis makes a great case to mount a single 3.5” hard drive and the Cruiser board. Common applications include media servers and backup servers. Mounting the Exaviz Cruiser in this case requires 3D printing a base plate that attaches to the mini-ITX mounting points and provides the proper standoff height and positioning to align with the IO opening in the case. I also printed an IO cover and a cover for the power supply opening in the case. It doesn’t matter what you use for 3d printing filament. I used some old PLA I am trying to use up. PETG would work well too.
+
+<img width="4032" height="3024" alt="IMG_1311" src="https://github.com/user-attachments/assets/1393d387-0a37-4c5b-8e65-58601ba41c05" />
 
 To mount the Cruiser board to the base plate I used a m2.5 tap to cut threads into the four standoffs and mounted the Cruiser board with nylon m2.5 screws. The base plate mounts to the case with just the two mounting points in the middle of the case. The IO cover plate mounts to two screw points on either side of the IO cutout. It holds the Cruiser board down along the IO cutout edge. I also drilled and tapped three holes in the power supply cover and mounted it with m2.5 nylon screws (hint: use a 1/16” drill not a 2mm drill for the holes that will be tapped - the nylon screws fit tighter).
 
