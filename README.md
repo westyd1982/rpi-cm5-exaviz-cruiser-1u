@@ -1,3 +1,5 @@
+<img width="4032" height="3024" alt="IMG_1310" src="https://github.com/user-attachments/assets/4018979e-a25b-4d48-9ed6-03cab9f2a5a9" />
+<img width="4032" height="3024" alt="IMG_1311" src="https://github.com/user-attachments/assets/1393d387-0a37-4c5b-8e65-58601ba41c05" />
 # rpi-cm5-exaviz-cruiser-1u
 Putting an Exaviz Cruiser board with a Raspberry Pi CM5 in a 1U case creates a powerful but low power 24/7 server.
 
