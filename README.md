@@ -7,7 +7,7 @@ I’ve built a number of 1U servers using the earlier CM4 IO Board, a small 1U c
 
 My most recent build uses the Exaviz Cuiser Keel in a 1U case with a 4TB 3.5” hard drive to serve as a Jellyfin media server and an Omada Controller (run in Docker) to manage two tp-link Omada WiFi access points and a tp-link managed POE switch. I bought the Cruiser Keel before my application came along. The full Cruiser with the POE switch would have been a better option for my application in that I could have reduced the hardware in my server rack as I wouldn’t have needed a separate POE switch for the access points and other network equipment.
 
-The Build
+<b>The Build</b>
 
 The Rackchoice 1U Compact mini-ITX Chassis makes a great case to mount a single 3.5” hard drive and the Cruiser board. Common applications include media servers and backup servers. Mounting the Exaviz Cruiser in this case requires 3D printing a base plate that attaches to the mini-ITX mounting points and provides the proper standoff height and positioning to align with the IO opening in the case. I also printed an IO cover and a cover for the power supply opening in the case. It doesn’t matter what you use for 3d printing filament. I used some old PLA I am trying to use up. PETG would work well too.
 
@@ -22,7 +22,7 @@ For my application, I mounted a Raspberry Pi Compute Module 5, 4GB RAM, Lite - C
 The system is powered from a 24V power supply connected to the barrel jack on the Cruiser board.
 
 
-Partial Shopping List
+<b>Partial Shopping List</b>
 
 Rackchoice 1U Compact Server/Desktop mini-ITX Chassis - 9.84" Depth,Supports Mini-ITX Motherboard, Type-C & USB3.0, Black - https://www.amazon.com/dp/B0B3MG34D1
 
